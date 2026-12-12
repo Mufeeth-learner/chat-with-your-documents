@@ -1,0 +1,4 @@
+streamlit>=1.36
+groq>=0.9
+chromadb>=0.5
+pypdf>=4.0
